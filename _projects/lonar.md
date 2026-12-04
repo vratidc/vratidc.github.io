@@ -1,7 +1,7 @@
 ---
 description: "Interactive MR Experience to Explore the Lonar Crater - IMXD Lab, IDC School of Design, IIT Bombay"
-title:  "Lonar Crater XR"
-excerpt: Interactive MR Experience to Explore the Lonar Crater
+title:  "Lonar Crater - XR Experience"
+excerpt: Interactive VR & MR Experience to Explore the Lonar Crater
 layout: projects   
 selected: "false"
 homepage: "false"
@@ -26,32 +26,32 @@ team_members_align: "text-left"
 gallery1:
   - url: 
     image_path: /assets/img/projects/lonar/1.png
-    alt: "Design of the handheld map"
-    title: "Design of the handheld map"
+    alt: "Starting space"
+    title: "Starting space"
   - url: 
     image_path: /assets/img/projects/lonar/2.png
-    alt: "Handheld map being used"
-    title: "Handheld map being used"
+    alt: "Home space"
+    title: "Home space"
 
 gallery2:
   - url: 
     image_path: /assets/img/projects/lonar/nav1.png
-    alt: "Design of the handheld map"
-    title: "Design of the handheld map"
+    alt: "Inside a landmark"
+    title: "Inside a landmark"
   - url: 
     image_path: /assets/img/projects/lonar/nav2.png
-    alt: "Handheld map being used"
-    title: "Handheld map being used"   
+    alt: "MR experience in the museum"
+    title: "MR experience in the museum"   
     
 gallery3:
   - url: 
-    image_path: /assets/img/projects/lonar/banner.png
-    alt: "Design of the handheld map"
-    title: "Design of the handheld map"
+    image_path: /assets/img/projects/lonar/lonar1.gif
+    alt: "Selecting a landmark"
+    title: "Selecting a landmark"
   - url: 
-    image_path: /assets/img/projects/lonar/vr4.png
-    alt: "Handheld map being used"
-    title: "Handheld map being used"      
+    image_path: /assets/img/projects/lonar/lonar1.gif
+    alt: "Entering a landmark"
+    title: "Entering a landmark"      
 
 permalink: projects/lonarproject
 ---
@@ -82,6 +82,10 @@ The project follows a research-driven, iterative design process grounded in muse
 
 ## Objective
 
+- To demonstrate the potential of Mixed Reality as a public-facing medium for science and heritage communication
+- To make Lonar Crater’s geological and cultural narratives more accessible to non-expert audiences
+- To create a prototype that can inform future installations for the proposed Lonar Experience Centre.
+
 <figure class="align-center" style="width:100%;">
   <img src="{{ site.url }}{{ site.baseurl }}/assets/img/projects/lonar/IA.png" alt="Information architecture of the Lonar Crater experience, showing the sequence and the connection between the scenes">
   <figcaption>Information architecture of the Lonar Crater experience, showing the sequence and the connection between the scenes
@@ -90,19 +94,9 @@ The project follows a research-driven, iterative design process grounded in muse
 
 <br>
 
-- To demonstrate the potential of Mixed Reality as a public-facing medium for science and heritage communication
-- To make Lonar Crater’s geological and cultural narratives more accessible to non-expert audiences
-- To create a prototype that can inform future installations for the proposed Lonar Experience Centre.
-
 {% include gallery id="gallery1" caption="" %}
-
-<figure class="align-center" style="width:100%;">
-  <img src="{{ site.url }}{{ site.baseurl }}/assets/img/projects/lonar/3.png" alt="Information architecture of the Lonar Crater experience, showing the sequence and the connection between the scenes">
-  <figcaption>
-  </figcaption>
-</figure> 
-{% include gallery id="gallery2" caption="" %}
-{% include gallery id="gallery3" caption="" %}
+{% include gallery id="gallery2" caption="Storyboarding and planning of the project" %}
+{% include gallery id="gallery3" caption="Screencaptures form the experience" %}
 
 ## Outcome
 
