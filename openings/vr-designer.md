@@ -17,8 +17,9 @@ open: true                      # true = Current Openings, false = Past Openings
 #   interviewed   Interviews completed
 #   closed        Applications closed
 #   announced     Selections announced (IRCC award openings, once IRCC announces results)
+#   selected      Selection emails sent (lab openings; selected candidates informed directly)
 #   filled        Position filled
-status: closed
+status: selected
 icon: design                    # card icon: 3d, vr or design
 tag: Internship        # label above the title (card and page)
 
