@@ -28,18 +28,6 @@ team_members_align: "text-left"
 permalink: projects/fina
 
 
-gallery1:
-  - aspect: "1/2"
-    url: 
-    image_path: /assets/img/projects/fina/Hand_Tracking_Possiblities_Fina.gif
-    alt: ""
-    title: ""
-  - aspect: "1/2"
-    url:
-    image_path: /assets/img/projects/fina/Ray_Casting_Kebab_Fina.gif
-    alt: ""
-    title: ""
-
 gallery2:
   - url: 
     image_path: /assets/img/projects/fina/interaction_fina.png
@@ -103,9 +91,7 @@ Most VR headsets still use ray-casting as the default interaction method, which 
 
 ### Raycasting in File Management
 
-File management in the Meta Quest 2 is currently almost exactly the way it would be on a 2D touchscreen device. Notice the presence of kebab menus for basic tasks like delete and the lack of basic tasks like move or copy.
-
-{% include gallery_captions id="gallery1" caption="The Raycasting interaction method. Source: Meta.com" %}
+File management in the Meta Quest 2 is currently almost exactly the way it would be on a 2D touchscreen device, with kebab menus for basic tasks like delete and no basic tasks like move or copy.
 
 
 ## File Management

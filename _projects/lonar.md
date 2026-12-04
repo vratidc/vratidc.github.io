@@ -1,5 +1,6 @@
 ---
-title:  "Cratering in Lonar"
+description: "Interactive MR Experience to Explore the Lonar Crater - IMXD Lab, IDC School of Design, IIT Bombay"
+title:  "Lonar Crater XR"
 excerpt: Interactive MR Experience to Explore the Lonar Crater
 layout: projects   
 selected: "false"
@@ -8,8 +9,10 @@ fullpage: "yes"
 active: "yes"
 date: 2025-11-01
 
+og_image: /assets/img/projects/lonar/og_lonar.jpg
+
 header:
-    teaser: /assets/img/projects/lonar/mbnr.png
+    teaser: /assets/img/projects/lonar/teaser_lonar.jpg
 tags: VR MR Design
 
 banner_image1:
