@@ -32,8 +32,6 @@ gallery1:
     image_path: /assets/img/projects/lonar/2.png
     alt: "Home space"
     title: "Home space"
-
-gallery2:
   - url: 
     image_path: /assets/img/projects/lonar/nav1.png
     alt: "Inside a landmark"
@@ -43,13 +41,13 @@ gallery2:
     alt: "MR experience in the museum"
     title: "MR experience in the museum"   
     
-gallery3:
+gallery2:
   - url: 
     image_path: /assets/img/projects/lonar/lonar1.gif
     alt: "Selecting a landmark"
     title: "Selecting a landmark"
   - url: 
-    image_path: /assets/img/projects/lonar/lonar1.gif
+    image_path: /assets/img/projects/lonar/lonar2.gif
     alt: "Entering a landmark"
     title: "Entering a landmark"      
 
@@ -94,9 +92,8 @@ The project follows a research-driven, iterative design process grounded in muse
 
 <br>
 
-{% include gallery id="gallery1" caption="" %}
-{% include gallery id="gallery2" caption="Storyboarding and planning of the project" %}
-{% include gallery id="gallery3" caption="Screencaptures form the experience" %}
+{% include gallery id="gallery1" caption="Storyboarding and planning of the project" %}
+{% include gallery id="gallery2" caption="Screencaptures form the experience" %}
 
 ## Outcome
 
