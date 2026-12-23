@@ -16,6 +16,7 @@ og_image: /assets/img/projects/manholeproject/manhole2_teaser_small.jpg
 
 header:
     image: /assets/img/projects/manholeproject/manhole2_header.gif
+    og_image: /assets/img/projects/manholeproject/manhole2_teaser_small.jpg
     teaser: /assets/img/projects/manholeproject/manhole2_teaser.png
 
 tags: VR VR-Film Narrative Research
@@ -42,6 +43,29 @@ gallery1:
     title: "Deckor.co"    
 
 ---
+
+<style>
+/* Styles for this page only: gold instead of green on hover and focus */
+.layout--manholeprojectspage .masthead a:hover,
+.layout--manholeprojectspage .greedy-nav a:hover,
+.layout--manholeprojectspage .greedy-nav .hidden-links a:hover,
+.layout--manholeprojectspage .new-nav a:hover,
+.layout--manholeprojectspage .new-nav .hidden-links a:hover,
+.layout--manholeprojectspage .page__content .header-link,
+.layout--manholeprojectspage .page__content a:hover,
+.layout--manholeprojectspage .page__content a:focus { color: #cc9200; }
+.layout--manholeprojectspage .navicon,
+.layout--manholeprojectspage .navicon::before,
+.layout--manholeprojectspage .navicon::after,
+.layout--manholeprojectspage .greedy-nav__toggle:hover .navicon,
+.layout--manholeprojectspage .greedy-nav__toggle:hover .navicon::before,
+.layout--manholeprojectspage .greedy-nav__toggle:hover .navicon::after { background: #332222; }
+.layout--manholeprojectspage a:focus,
+.layout--manholeprojectspage button:focus { outline-color: #cc9200; }
+.layout--manholeprojectspage .screen-reader-shortcut { color: #8f6600; }
+.layout--manholeprojectspage ::selection { background: #fcd5ce; }
+.layout--manholeprojectspage .page__content tr:hover { background: #fdf3f1; }
+</style>
 
 <strong>Synopsis: </strong> <i>“Compelled by the exigencies of poor economic life and caste identity, Amitabh, a young law graduate, becomes a manual scavenger. One day, to earn some extra money to support his family, he decides to get inside a large, unsafe sewer to clear a blockage. He has neither protective gear nor an accompanying engineer to check for poisonous gases. Will Amitabh come out safely?”</i>
 <br><br>
@@ -84,7 +108,7 @@ This is a 6 degrees-of-freedom (6DoF) VR narrative experience created using the 
 
 In the evolving landscape of film and storytelling, Virtual Reality (VR) is emerging as a transformative medium. Unlike traditional films constrained by a static frame, VR offers six degrees of freedom, allowing audiences to explore stories from multiple perspectives and move within the story environment. This shift from passive observation to active participation poses both opportunities and challenges for narrative creators. Among the projects exploring this new frontier is "Into the Manhole" a work that attempts to merge the boundaries of film and interactive experience.
 
-A detailed documentation of our design process and technical pipeline will be updated soon.
+Read about our design process and technical pipeline in <a href="{{ site.url }}{{ site.baseurl }}/projects/itm-making" style="color:#cc9200;">Making of Into the Manhole</a>.
 <br><br>
 
 <!-- 360-degree image embed. -->
@@ -227,7 +251,7 @@ A detailed documentation of our design process and technical pipeline will be up
   <h3 id="page-title" class="page__title" style="margin-top: 20px;">Cast (Voice & Mocap)</h3>
   <p><small>
     <a href="https://www.linkedin.com/in/aniruddha-deodhar-040534223?" target="_blank"><b>Aniruddha Deodhar</b></a> : Bunty Ram<br>
-    <a href="https://www.linkedin.com/in/adarsh-kumar-85a91a272/" target="_blank"><b>Gandharva Walavalkar</b></a> : Amitabh Ruth<br>
+    <b>Gandharva Walavalkar</b> : Amitabh Ruth<br>
     <a href="https://www.linkedin.com/in/adarsh-kumar-85a91a272/" target="_blank"><b>Adarsh Kumar</b></a> : Amitabh Ruth<br>
     <a href="http://linkedin.com/in/gvsree" target="_blank"><b>G V Sreekumar</b></a> : Angry Uncle<br>
   </small></p>
