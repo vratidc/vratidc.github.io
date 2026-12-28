@@ -108,7 +108,10 @@ This is a 6 degrees-of-freedom (6DoF) VR narrative experience created using the 
 
 In the evolving landscape of film and storytelling, Virtual Reality (VR) is emerging as a transformative medium. Unlike traditional films constrained by a static frame, VR offers six degrees of freedom, allowing audiences to explore stories from multiple perspectives and move within the story environment. This shift from passive observation to active participation poses both opportunities and challenges for narrative creators. Among the projects exploring this new frontier is "Into the Manhole" a work that attempts to merge the boundaries of film and interactive experience.
 
+A detailed documentation of our design process and technical pipeline will be updated soon.
+{% comment %}Link to the making-of page, hidden for now:
 Read about our design process and technical pipeline in <a href="{{ site.url }}{{ site.baseurl }}/projects/itm-making" style="color:#cc9200;">Making of Into the Manhole</a>.
+{% endcomment %}
 <br><br>
 
 <!-- 360-degree image embed. -->

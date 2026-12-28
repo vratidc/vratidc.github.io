@@ -78,7 +78,7 @@ in never changes its URL**.
 |---|---|---|
 | `_pages/main/` | index (homepage), about, activities, blog, contact, courses, openings, people, projects, publications, student-projects, 404 | `/`, `/about`, `/activities`, `/updates/`, `/contact`, `/courses`, `/openings`, `/people`, `/projects`, `/publications`, `/student-projects`, `/404.html` |
 | `_pages/showcases/` | Course showcases `de677-showcase-2021` … `2026`, `de712-showcase-2024` … `2026` | Same as the file name, e.g. `/de677-showcase-2026` |
-| `_pages/project-pages/` | manhole-project1, socialxrparty, unity-ar, artwo | `/manhole-project`, `/socialxrparty`, `/unity-ar`, `/artwo/` |
+| `_pages/project-pages/` | manhole-project1, socialxrparty, unity-ar, artwo, manhole2_itm_making (Making of Into the Manhole: shared by direct link, not linked from other pages or in the sitemap) | `/manhole-project`, `/socialxrparty`, `/unity-ar`, `/artwo/`, `/projects/itm-making` |
 | `_pages/apps/` | archeck (AR Check app privacy policy) | `/apps/archeck/policy` |
 | `_pages/internal/` | internalsites | `/sites` |
 | `_pages/archive/` | indexold, scholar-remote (old versions, kept for reference) | `/indexold`, `/scholar-remote-old/` |
