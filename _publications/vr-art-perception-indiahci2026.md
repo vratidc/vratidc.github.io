@@ -9,7 +9,7 @@ venue: "India HCI 2026 - 17th Indian Conference on Human-Computer Interaction, H
 excerpt: "Full Paper - Elvira Mishra and Jayesh Pillai - India HCI 2026 - 17th Indian Conference on Human-Computer Interaction, Hyderabad"
 homepage: "false"
 fullpage: "yes"
-link:
+link: "https://doi.org/10.1145/3860640.3860658"
 PDF:
 website:
 header:
